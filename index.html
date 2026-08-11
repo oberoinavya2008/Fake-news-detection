@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detection Using Logic</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+        }
+
+        .formula {
+            background-color: #eef2f7;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            border-radius: 8px;
+        }
+
+        .steps {
+            line-height: 1.8;
+        }
+
+        .conclusion {
+            background-color: #e8f5e9;
+            padding: 15px;
+            border-left: 5px solid green;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>FAKE NEWS DETECTION USING LOGIC</h1>
+    <p>Assignment 13 – Logic and Proofs</p>
+</header>
+
+<div class="container">
+
+    <!-- Introduction -->
+    <div class="section">
+        <h2>1. Introduction</h2>
+
+        <p>
+            Fake news is false or misleading information presented as real news.
+            It can spread through social media, websites and messaging applications.
+            Logic can help us analyse a news claim using propositions, evidence,
+            logical consistency and rules of inference.
+        </p>
+    </div>
+
+    <!-- Problem Statement -->
+    <div class="section">
+        <h2>2. Problem Statement</h2>
+
+        <p>
+            Consider the news claim:
+        </p>
+
+        <p><b>
+            "College X has cancelled all examinations for the entire year."
+        </b></p>
+
+        <p>
+            We need to check whether the source is reliable, whether an official
+            source confirms the claim, whether evidence is available and whether
+            trusted sources report the same information.
+        </p>
+    </div>
+
+    <!-- Fact Checking -->
+    <div class="section">
+        <h2>3. Fact Checking</h2>
+
+        <ul>
+            <li>Check the source of the news.</li>
+            <li>Check the official website or notice.</li>
+            <li>Look for supporting evidence.</li>
+            <li>Compare with trusted sources.</li>
+            <li>Check for contradictory information.</li>
+        </ul>
+    </div>
+
+    <!-- Evidence -->
+    <div class="section">
+        <h2>4. Evidence</h2>
+
+        <p>
+            Evidence is information that supports or disproves a news claim.
+            Examples include official notices, college websites, authorised
+            statements and reports from trusted news sources.
+        </p>
+    </div>
+
+    <!-- Propositions -->
+    <div class="section">
+        <h2>5. Propositions</h2>
+
+        <table>
+            <tr>
+                <th>Symbol</th>
+                <th>Proposition</th>
+            </tr>
+
+            <tr>
+                <td>P</td>
+                <td>The news source is reliable.</td>
+            </tr>
+
+            <tr>
+                <td>Q</td>
+                <td>An official source confirms the claim.</td>
+            </tr>
+
+            <tr>
+                <td>R</td>
+                <td>Reliable evidence is available.</td>
+            </tr>
+
+            <tr>
+                <td>S</td>
+                <td>Trusted sources report the same information.</td>
+            </tr>
+
+            <tr>
+                <td>T</td>
+                <td>Contradictory information is present.</td>
+            </tr>
+
+            <tr>
+                <td>F</td>
+                <td>The news claim is reliable.</td>
+            </tr>
+
+            <tr>
+                <td>N</td>
+                <td>The news claim is suspicious.</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Logical Expressions -->
+    <div class="section">
+        <h2>6. Logical Expressions</h2>
+
+        <p>If the source is reliable and an official source confirms the claim:</p>
+
+        <div class="formula">
+            (P ∧ Q) → F
+        </div>
+
+        <p>If reliable evidence is available and trusted sources agree:</p>
+
+        <div class="formula">
+            (R ∧ S) → F
+        </div>
+
+        <p>If contradictory information is present:</p>
+
+        <div class="formula">
+            T → N
+        </div>
+
+        <p>Main reliability condition:</p>
+
+        <div class="formula">
+            F = (P ∧ Q) ∨ (R ∧ S)
+        </div>
+    </div>
+
+    <!-- Logical Consistency -->
+    <div class="section">
+        <h2>7. Logical Consistency & Contradictions</h2>
+
+        <p>
+            Logical consistency means that statements should not contradict
+            each other.
+        </p>
+
+        <p>
+            Example:
+        </p>
+
+        <p>
+            <b>P:</b> College X has cancelled all examinations.
+        </p>
+
+        <p>
+            <b>Q:</b> College X has announced that examinations will be conducted
+            as scheduled.
+        </p>
+
+        <p>
+            These statements contradict each other. Therefore, the information
+            needs further verification.
+        </p>
+
+        <div class="formula">
+            P ∧ ¬P = Contradiction
+        </div>
+    </div>
+
+    <!-- Working Procedure -->
+    <div class="section">
+        <h2>8. Working Procedure</h2>
+
+        <ol class="steps">
+            <li>Collect the news claim.</li>
+            <li>Check whether the source is reliable.</li>
+            <li>Check official confirmation.</li>
+            <li>Collect supporting evidence.</li>
+            <li>Compare trusted sources.</li>
+            <li>Check for contradictions.</li>
+            <li>Represent conditions using propositions.</li>
+            <li>Apply logical expressions and inference rules.</li>
+            <li>Make the final decision.</li>
+        </ol>
+    </div>
+
+    <!-- Truth Table -->
+    <div class="section">
+        <h2>9. Truth Table</h2>
+
+        <p>For F = P ∧ Q:</p>
+
+        <table>
+            <tr>
+                <th>P</th>
+                <th>Q</th>
+                <th>P ∧ Q</th>
+            </tr>
+
+            <tr>
+                <td>True</td>
+                <td>True</td>
+                <td>True</td>
+            </tr>
+
+            <tr>
+                <td>True</td>
+                <td>False</td>
+                <td>False</td>
+            </tr>
+
+            <tr>
+                <td>False</td>
+                <td>True</td>
+                <td>False</td>
+            </tr>
+
+            <tr>
+                <td>False</td>
+                <td>False</td>
+                <td>False</td>
+            </tr>
+        </table>
+
+        <p>
+            <b>Conclusion:</b> The claim is reliable only when both P and Q are true.
+        </p>
+    </div>
+
+    <!-- Inference -->
+    <div class="section">
+        <h2>10. Rules of Inference</h2>
+
+        <h3>Modus Ponens</h3>
+
+        <div class="formula">
+            Q → F<br>
+            Q<br>
+            ∴ F
+        </div>
+
+        <p>
+            Therefore, if the official source confirms the claim,
+            the claim is reliable.
+        </p>
+
+        <h3>Modus Tollens</h3>
+
+        <div class="formula">
+            R → V<br>
+            ¬V<br>
+            ∴ ¬R
+        </div>
+
+        <p>
+            Therefore, if the claim cannot be verified,
+            reliable evidence is not available.
+        </p>
+    </div>
+
+    <!-- Application -->
+    <div class="section">
+        <h2>11. Application</h2>
+
+        <p>
+            Consider the claim:
+            <b>"College X has cancelled all examinations for the entire year."</b>
+        </p>
+
+        <p>
+            Suppose:
+            P = False, Q = False, R = False, S = False and T = True.
+        </p>
+
+        <div class="formula">
+            T → N<br>
+            T = True<br>
+            ∴ N = True
+        </div>
+
+        <div class="conclusion">
+            <b>Conclusion:</b> The news claim is suspicious and requires
+            further verification.
+        </div>
+    </div>
+
+    <!-- Limitations -->
+    <div class="section">
+        <h2>12. Limitations</h2>
+
+        <ul>
+            <li>Logic alone cannot detect every fake news story.</li>
+            <li>Reliable sources can sometimes make mistakes.</li>
+            <li>Human judgement may be required.</li>
+            <li>Logic may not fully understand sarcasm or context.</li>
+        </ul>
+    </div>
+
+    <!-- Future Improvements -->
+    <div class="section">
+        <h2>13. Future Improvements</h2>
+
+        <ul>
+            <li>Use Artificial Intelligence for automatic detection.</li>
+            <li>Compare multiple trusted sources.</li>
+            <li>Use Natural Language Processing (NLP).</li>
+            <li>Connect the system with fact-checking databases.</li>
+        </ul>
+    </div>
+
+    <!-- Conclusion -->
+    <div class="section">
+        <h2>14. Conclusion</h2>
+
+        <p>
+            Logic helps analyse fake news using propositions, evidence,
+            consistency, contradictions and rules of inference. It can help
+            classify a news claim as reliable or suspicious.
+        </p>
+
+        <p>
+            However, logic should be combined with fact checking,
+            human judgement and Artificial Intelligence for better results.
+        </p>
+    </div>
+
+    <!-- References -->
+    <div class="section">
+        <h2>15. References</h2>
+
+        <ol>
+            <li>Kenneth H. Rosen – Discrete Mathematics and Its Applications</li>
+            <li>UNESCO – Misinformation and Disinformation Resources</li>
+            <li>Reuters Fact Check</li>
+            <li>Google Fact Check Tools</li>
+        </ol>
+    </div>
+
+</div>
+
+<footer>
+    <p>Assignment 13 – Fake News Detection Using Logic</p>
+</footer>
+
+</body>
+</html>
